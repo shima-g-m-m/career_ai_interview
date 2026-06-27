@@ -1,0 +1,88 @@
+2026-06-27 06:19:58,593 [INFO] Starting session: mode=video, file=my_cvG.pdf, jd_len=2314
+2026-06-27 06:19:59,328 [INFO] load_cv: user=db891dfe-8a1f-4eb7-964c-da0e92b71b8b
+2026-06-27 06:20:02,699 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:20:02,704 [INFO] Loading faiss with AVX512 support.
+2026-06-27 06:20:02,753 [INFO] Successfully loaded faiss with AVX512 support.
+2026-06-27 06:20:02,952 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:20:04,102 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:20:04,167 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:20:05,050 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:20:05,057 [INFO] Interview Blueprint (8 questions):
+  Q1 [warmup] background (project)+1fu
+  Q2 [technical] core_domain_knowledge (technical)+1fu
+  Q3 [definition] practical_experience (definition)+1fu [CI/CD]
+  Q4 [technical] problem_solving (comparison)+1fu
+  Q5 [deep_technical] tools_and_technologies (scenario)+1fu
+  Q6 [technical] c_proficiency (trade_off)+1fu
+  Q7 [behavioral] communication (behavioral)+1fu
+  Q8 [closing] arm_cortex_proficiency (debug)+1fu
+2026-06-27 06:20:05,057 [INFO] Dataset loaded: 4 entries for role=embedded_software_engineer, user=db891dfe-8a1f-4eb7-964c-da0e92b71b8b
+2026-06-27 06:20:05,057 [INFO] Pre-computing embeddings for 4 dataset entries...
+2026-06-27 06:20:06,182 [INFO] Embeddings computed: 4/4 succeeded
+2026-06-27 06:20:06,182 [INFO] Dataset ready: 4 entries for role=embedded_software_engineer
+2026-06-27 06:20:06,233 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:20:08,743 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:20:08,746 [INFO] Q1 [warmup/project] background: What is the difference between UART and SPI, and when would ...
+2026-06-27 06:20:08,746 [INFO] Session started: user=db891dfe-8a1f-4eb7-964c-da0e92b71b8b, role=Embedded Software Engineer, level=junior, mode=video, competencies=11
+2026-06-27 06:22:09,453 [INFO] Video answer: user=db891dfe-8a1f-4eb7-964c-da0e92b71b8b, file=uploads/video_fd9237e7-6524-454a-bdb7-f4f97abadfeb.webm, practice=True
+2026-06-27 06:22:13,271 [INFO] Pre-transcoded WebM VP8 → MP4 H.264 for video analysis: /tmp/tmpe4nhfp8e.mp4
+2026-06-27 06:22:14,496 [INFO] ffmpeg extracted 5/5 frames from /tmp/tmpe4nhfp8e.mp4 (duration=62.2s)
+2026-06-27 06:22:38,985 [INFO] Video CV: face=100% eye=100% centre=100% brightness=119
+2026-06-27 06:22:38,986 [INFO] Video analysed via basic CV — available=True
+2026-06-27 06:24:18,570 [INFO] [eval] Q: What is the difference between UART and SPI, and when would you choose one over ...
+2026-06-27 06:24:18,570 [INFO] [eval] A (624 chars): UART and SPRAR push real communication protocols, but they are designed for different Use cases. UART is a synchronous a...
+2026-06-27 06:24:18,782 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:24:20,772 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:24:20,775 [INFO] [eval] raw LLM output (1376 chars): {"score": 6, "technical_accuracy": 8, "feedback": "The candidate correctly identified the difference between UART and SPI, and provided a basic understanding of their use cases. However, the answer la
+2026-06-27 06:24:20,775 [INFO] [eval] parsed score=6 tech=8 comm=6
+2026-06-27 06:24:21,581 [INFO] [eval] Score: LLM score: 7.0/10 (65%) + Dataset score: 5.5/10 (35%, 60% similarity via embedding) = 6.5/10. Missing concepts: STAR method, specific situation, active listening, data-driven, compromise
+2026-06-27 06:24:21,581 [INFO] [_run_turn] after evaluate: score=6.5, turns_before=0
+2026-06-27 06:24:21,582 [INFO] [_run_turn] after record_turn: turns=1, is_practice=True
+2026-06-27 06:24:21,582 [INFO] [_run_turn] action=followup, main_qi=0, total_fu=1
+2026-06-27 06:24:22,070 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:24:23,362 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:24:25,322 [INFO] Video answer: user=db891dfe-8a1f-4eb7-964c-da0e92b71b8b, file=uploads/video_ffbea03f-15e7-447a-a63a-9b8ee1775928.webm, practice=False
+2026-06-27 06:24:33,999 [INFO] Pre-transcoded WebM VP8 → MP4 H.264 for video analysis: /tmp/tmpgs1put2x.mp4
+2026-06-27 06:24:34,868 [INFO] ffmpeg extracted 5/5 frames from /tmp/tmpgs1put2x.mp4 (duration=62.2s)
+2026-06-27 06:24:59,331 [INFO] Video CV: face=100% eye=100% centre=100% brightness=119
+2026-06-27 06:24:59,331 [INFO] Video analysed via basic CV — available=True
+2026-06-27 06:26:15,383 [INFO] [eval] Q: You mentioned that UART is suitable for communication with devices such as GPS m...
+2026-06-27 06:26:15,383 [INFO] [eval] A (624 chars): UART and SPRAR push real communication protocols, but they are designed for different Use cases. UART is a synchronous a...
+2026-06-27 06:26:15,799 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:26:17,427 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:26:17,430 [INFO] [eval] raw LLM output (1301 chars): {"score": 5, "technical_accuracy": 6, "feedback": "The candidate correctly identifies UART as suitable for communication with GPS modules but fails to address the asynchronous nature of GPS signals. T
+2026-06-27 06:26:17,430 [INFO] [eval] parsed score=5 tech=6 comm=5
+2026-06-27 06:26:18,162 [INFO] [eval] Score: LLM score: 5.3/10 (65%) + Dataset score: 5.5/10 (35%, 60% similarity via embedding) = 5.4/10. Missing concepts: STAR method, specific situation, active listening, data-driven, compromise
+2026-06-27 06:26:18,162 [INFO] [_run_turn] after evaluate: score=5.4, turns_before=1
+2026-06-27 06:26:18,163 [INFO] [_run_turn] after record_turn: turns=2, is_practice=False
+2026-06-27 06:26:18,163 [INFO] [_run_turn] action=new_question, main_qi=1, total_fu=1
+2026-06-27 06:26:18,554 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:26:19,275 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:26:19,278 [INFO] Q2 [technical/technical] core_domain_knowledge: What is DMA, and when would you use it in an embedded system...
+2026-06-27 06:26:42,621 [WARNING] _transcribe_preview error: ffprobe could not read file 'uploads/preview_67add3cd-44b2-4063-8468-7f93672af98a.webm': 
+2026-06-27 06:26:51,094 [INFO] Video answer: user=db891dfe-8a1f-4eb7-964c-da0e92b71b8b, file=uploads/video_0e8d117e-84eb-4c2d-ab66-dc50d7c9a495.webm, practice=False
+2026-06-27 06:26:51,144 [WARNING] WebM→MP4 transcode failed (rc=183), using original WebM: [matroska,webm @ 0x583b1f323280] EBML header parsing failed
+[in#0 @ 0x583b1f322fc0] Error opening input: Invalid data found when processing input
+Error opening input file uploads/video_0e8d117e-84eb-4
+2026-06-27 06:26:51,475 [INFO] ffmpeg extracted 0/5 frames from uploads/video_0e8d117e-84eb-4c2d-ab66-dc50d7c9a495.webm (duration=60.0s)
+2026-06-27 06:26:51,475 [WARNING] ffmpeg frame extraction failed (ffmpeg could only extract 0 frames — video may be too short or corrupted), falling back to OpenCV
+2026-06-27 06:26:51,528 [ERROR] Frame extraction failed: Neither ffmpeg nor OpenCV could open video: uploads/video_0e8d117e-84eb-4c2d-ab66-dc50d7c9a495.webm
+2026-06-27 06:26:51,583 [WARNING] Video audio extraction/transcription failed: ffprobe could not read 'uploads/video_0e8d117e-84eb-4c2d-ab66-dc50d7c9a495.webm': 
+Traceback (most recent call last):
+  File "/home/shima/Downloads/career_ai_v25_delivery_fix/career_ai_fixed/graph/nodes.py", line 594, in process_answer
+    audio_path = extract_audio_from_video(media_path)
+  File "/home/shima/Downloads/career_ai_v25_delivery_fix/career_ai_fixed/video/video_processor.py", line 106, in extract_audio_from_video
+    info = _probe_video(video_path)
+  File "/home/shima/Downloads/career_ai_v25_delivery_fix/career_ai_fixed/video/video_processor.py", line 49, in _probe_video
+    raise RuntimeError(
+        f"ffprobe could not read '{path}': {result.stderr.strip()}"
+    )
+RuntimeError: ffprobe could not read 'uploads/video_0e8d117e-84eb-4c2d-ab66-dc50d7c9a495.webm': 
+2026-06-27 06:26:51,585 [INFO] [_run_turn] after evaluate: score=0.0, turns_before=2
+2026-06-27 06:26:51,585 [INFO] [_run_turn] after record_turn: turns=3, is_practice=False
+2026-06-27 06:26:51,585 [INFO] [_run_turn] action=followup, main_qi=1, total_fu=2
+2026-06-27 06:26:51,682 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:26:52,315 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-27 06:26:54,321 [INFO] Early finish: 1 answered, 7 unanswered → scores padded with 0s
+2026-06-27 06:26:54,373 [INFO] HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+2026-06-27 06:26:55,960 [INFO] HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
